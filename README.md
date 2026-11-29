@@ -1,6 +1,6 @@
 # Laravel + PostgreSQL
 
-AppThrust application template. The container listens on port 8080.
+AppThrust application template using Laravel 12 with locked Composer dependencies. The container listens on port 8080.
 
 ## Local Docker check
 
